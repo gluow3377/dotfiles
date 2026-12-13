@@ -204,6 +204,7 @@ doas sed -i '/session    include      system-local-login/a session    optional  
 
 doas usermod -aG libvirt,bluetooth,wireshark,_incus-admin gluow
 doas ln -s /etc/sv/{libvirtd,virtlockd,virtlogd,bluetoothd,power-profiles-daemon,incus,greetd} /var/service/
+doas touch /etc/sv/incus/down
 
 fprintd-enroll -f right-index-finger "$USER"
 
