@@ -20,7 +20,7 @@ compinit
 zstyle ':completion:*' menu select
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
 
-bindkey -v
+bindkey -e
 
 alias ls='lsd'
 alias tree='lsd --tree'
