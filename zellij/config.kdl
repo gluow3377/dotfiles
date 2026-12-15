@@ -298,6 +298,9 @@ load_plugins {
 web_client {
     font "monospace"
 }
+terminal {
+    window_decorations false
+}
  
 // Use a simplified UI without special fonts (arrow glyphs)
 // Options:
@@ -377,7 +380,7 @@ default_mode "normal"
 //   - true (default, enabled)
 //   - false
 // 
-// pane_frames false
+pane_frames false
  
 // Set the pane frame style when pane_frames is enabled
 // Options:
