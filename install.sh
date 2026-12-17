@@ -132,8 +132,7 @@ cp -r bat cava fastfetch fish kitty lazygit niri noctalia nvim ranger zellij bto
 mkdir -p /home/gluow/.local/share/color-schemes
 cp color-schemes/GruvboxDark.colors /home/gluow/.local/share/color-schemes/
 cp images/* /home/gluow/Изображения/
-cp lavat.sh /home/gluow/
-cp .gitconfig /home/gluow/
+cp lavat.sh .gitconfig /home/gluow/
 
 dbus-run-session -- sh -ec '
 gsettings set org.gnome.desktop.interface gtk-theme adw-gtk3-dark
