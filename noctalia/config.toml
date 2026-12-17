@@ -132,7 +132,7 @@ check_interval = 10
 elevation = "doas"
 
 [plugins]
-enabled = [ "aristides/udiskie", "gluow3377/xbps-notify", "piero-93/thinkpad-fan" ]
+enabled = [ "aristides/udiskie", "piero-93/thinkpad-fan", "gluow3377/xbps-notify" ]
 
     [[plugins.source]]
     kind = "git"
@@ -180,13 +180,13 @@ builtin = "Gruvbox"
 directory = "/home/gluow/Изображения"
 
     [wallpaper.default]
-    path = "/home/gluow/Изображения/yuki-nagato-starry-sky-1920x1080.jpg"
+    path = "/home/gluow/Изображения/yuki_nagato.png"
 
     [wallpaper.last]
-    path = "/home/gluow/Изображения/yuki-nagato-starry-sky-1920x1080.jpg"
+    path = "/home/gluow/Изображения/yuki_nagato.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/gluow/Изображения/yuki-nagato-starry-sky-1920x1080.jpg"
+    path = "/home/gluow/Изображения/yuki_nagato.png"
 
 [widget.battery]
 hide_when_plugged = true
