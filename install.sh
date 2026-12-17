@@ -151,8 +151,19 @@ cd /home/gluow/void-packages
 echo XBPS_ALLOW_RESTRICTED=yes >etc/conf
 
 echo 'repository=https://github.com/gluow3377/void-repo/releases/download/current' | doas tee /etc/xbps.d/20-gluow3377.conf
-doas xbps-install -S
-doas xbps-install -Suy font-jetbrains-mono-nerd noctalia lavat throne adw-gtk3 noctalia-greeter pokemon-colorscripts opencode
+doas xbps-install -Suy
+packages2=(
+  adw-gtk3
+  font-jetbrains-mono-nerd
+  lavat
+  noctalia
+  noctalia-greeter
+  opencode
+  pokemon-colorscripts
+  throne
+)
+
+doas xbps-install -Suy "${packages2[@]}"
 
 git clone https://github.com/gluow3377/void-repo.git /home/gluow/void-repo
 cp -r /home/gluow/void-repo/srcpkgs/* srcpkgs/
