@@ -7,7 +7,7 @@
     },
     "logo": {
         "type": "kitty-direct",
-        "source": "~/.config/fastfetch/cat_at_play.png",
+        "source": "~/.config/fastfetch/yuki_nagato.png",
         "width": 46,
         "height": 27,
         "padding": { "top": 1, "left": 1, "right": 1 }

@@ -327,7 +327,7 @@ local function field(name, value, comment, diagnostic)
 end
 
 function M.header()
-    return line('// Cat at Play, Henriëtte Ronner-Knip')
+    return line('// Yuki Nagato, The Melancholy of Haruhi Suzumiya')
 end
 
 function M.include(a)
