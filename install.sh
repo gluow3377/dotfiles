@@ -172,6 +172,7 @@ packages2=(
   noctalia
   noctalia-greeter
   opencode
+  opencode-desktop
   pokemon-colorscripts
   throne
 )
