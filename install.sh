@@ -107,7 +107,10 @@ packages=(
   uv
   v4l-utils
   virt-manager
+  virtualbox-ose
+  virtualbox-ose-dkms
   vlc
+  void-release-keys
   vscode
   vsv
   vulkan-loader
