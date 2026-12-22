@@ -33,9 +33,11 @@ packages=(
   gimp
   glmark2
   gnome-disk-utility
+  gparted
   gsettings-desktop-schemas
   gwenview
   incus
+  inkscape
   intel-gpu-tools
   jq
   keepassxc
@@ -60,6 +62,7 @@ packages=(
   lm_sensors
   lsd
   lua-language-server
+  lutris
   manpages-ru
   mesa-dri
   mesa-dri-32bit
@@ -109,6 +112,10 @@ packages=(
   vsv
   vulkan-loader
   vulkan-loader-32bit
+  wine
+  wine-32bit
+  wine-mono
+  winetricks
   wireshark-qt
   wl-clipboard
   xdg-desktop-portal
