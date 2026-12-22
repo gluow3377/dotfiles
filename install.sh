@@ -72,6 +72,8 @@ packages=(
   ntfs-3g
   nvme-cli
   nvtop
+  obs
+  obs-pipewire-audio-capture
   okular
   openbsd-netcat
   openjdk25
@@ -100,6 +102,7 @@ packages=(
   # tmux
   udiskie
   uv
+  v4l-utils
   virt-manager
   vlc
   vscode
@@ -108,6 +111,9 @@ packages=(
   vulkan-loader-32bit
   wireshark-qt
   wl-clipboard
+  xdg-desktop-portal
+  xdg-desktop-portal-gnome
+  xdg-desktop-portal-gtk
   xdg-user-dirs
   xmirror
   xtools
