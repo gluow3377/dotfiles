@@ -142,7 +142,7 @@ doas xbps-install -Suy "${packages[@]}"
 
 xdg-user-dirs-update
 
-cp -r bat cava fastfetch fish kitty lazygit niri noctalia nvim ranger zellij btop gtk-3.0 gtk-4.0 qt5ct qt6ct keepassxc kdeglobals /home/gluow/.config/
+cp -r bat cava fastfetch fish kitty lazygit niri noctalia nvim ranger zellij btop gtk-3.0 gtk-4.0 qt5ct qt6ct keepassxc kdeglobals xdg-desktop-portal /home/gluow/.config/
 # cp -r alacritty fuzzel tmux starship.toml /home/gluow/.config/
 # cp -r .zshrc .bashrc /home/gluow/
 mkdir -p /home/gluow/.local/share/color-schemes
