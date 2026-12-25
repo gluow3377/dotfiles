@@ -20,6 +20,9 @@ packages=(
   dconf
   ddcutil
   dmidecode
+  docker
+  docker-compose
+  docker-buildx
   dolphin
   duf
   edk2-ovmf
@@ -231,9 +234,9 @@ doas sed -i '/auth       requisite    pam_nologin.so/a auth       [success=1 def
 doas sed -i '/auth       include      system-local-login/a auth       optional     pam_kwallet5.so force_run' /etc/pam.d/greetd
 doas sed -i '/session    include      system-local-login/a session    optional     pam_kwallet5.so force_run' /etc/pam.d/greetd
 
-doas usermod -aG libvirt,bluetooth,wireshark,_incus-admin gluow
-doas ln -s /etc/sv/{libvirtd,virtlockd,virtlogd,bluetoothd,power-profiles-daemon,incus,greetd} /var/service/
-doas touch /etc/sv/incus/down
+doas usermod -aG libvirt,bluetooth,wireshark,_incus-admin,docker gluow
+doas ln -s /etc/sv/{libvirtd,virtlockd,virtlogd,bluetoothd,power-profiles-daemon,incus,greetd,docker} /var/service/
+doas touch /etc/sv/{incus,docker}/down
 
 fprintd-enroll -f right-index-finger "$USER"
 
