@@ -61,7 +61,7 @@ map('n', '<leader>rl', '<cmd>restart<CR>', { desc = 'Restart Neovim' })
 vim.api.nvim_create_autocmd('TextYankPost', {
     group = vim.api.nvim_create_augroup('config', { clear = true }),
     callback = function()
-        vim.hl.on_yank()
+        vim.hl.hl_op()
     end,
 })
 

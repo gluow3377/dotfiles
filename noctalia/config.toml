@@ -46,6 +46,7 @@ pinned = [
     "org.neovim.nvim",
     "org.keepassxc.KeePassXC",
     "org.telegram.desktop",
+    "com.ayugram.desktop",
     "Throne"
 ]
 show_dots = true
@@ -170,6 +171,7 @@ screen_time_enabled = true
         "org.neovim.nvim",
         "org.keepassxc.KeePassXC",
         "org.telegram.desktop",
+        "com.ayugram.desktop",
         "Throne"
     ]
 
