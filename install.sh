@@ -42,6 +42,7 @@ packages=(
   incus
   inkscape
   intel-gpu-tools
+  intel-media-driver
   jq
   keepassxc
   kitty
@@ -60,6 +61,7 @@ packages=(
   libspa-bluetooth
   libstdc++-32bit
   libva-32bit
+  libva-utils
   lld
   llvm
   lm_sensors
@@ -173,6 +175,7 @@ echo 'repository=https://github.com/gluow3377/void-repo/releases/download/curren
 doas xbps-install -Suy
 packages2=(
   adw-gtk3
+  ayugram-desktop
   font-jetbrains-mono-nerd
   lavat
   noctalia
